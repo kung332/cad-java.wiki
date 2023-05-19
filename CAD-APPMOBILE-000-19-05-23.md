@@ -15,7 +15,7 @@
 > ( nome.**java**) <br/> 
 
 ### ATIVIDADE DE PESQUISA
-> * `O QUE É JBM?`
+> * `O QUE É JBM?` LINK: https://docs.google.com/document/d/1UrQAXX_mcfwNq5I39Yqt5F658dnI7NIpDfmgiDepa0g/edit?usp=sharing
 
 
 
