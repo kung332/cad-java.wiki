@@ -6,4 +6,14 @@
 
 ***
 
-**JVM - `JAVA VIRTUAL MACHINE`**
+### `ESTAMOS FALANDO DE JAVA!`
+
+**JVM - `JAVA VIRTUAL MACHINE`** <br/> <br/> <br/> 
+
+
+* Para declarar qual tipo de código o documento comporta é de necessidade colocar
+> ( nome.**java**) <br/> 
+
+
+
+
