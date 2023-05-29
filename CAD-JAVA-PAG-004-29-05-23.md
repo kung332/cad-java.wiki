@@ -10,6 +10,7 @@
 `public class Ola { public static void main (String[]args){System.out.println("Olá Mundo"); } }` <br/><br/>
 
 ## *2 Variáveis Java <br/>
+> https://github.com/kung332/cad-java/blob/main/variaveisjava
 
 ## *3 Operadores Matemáticos <br/>
 
