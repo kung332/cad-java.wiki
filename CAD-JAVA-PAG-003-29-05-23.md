@@ -10,9 +10,13 @@
 `public class Ola { public static void main (String[]args){System.out.println("Olá Mundo"); } }` <br/><br/>
 
 ## *2 Variáveis Java <br/>
-> https://github.com/kung332/cad-java/blob/main/variaveisjava
+> https://github.com/kung332/cad-java/blob/main/variaveisjava <br/><br/>
 
-## *3 Operadores Matemáticos <br/>
+## *3 Ola Mundo Kotlin e variaveis <br/>
+> https://github.com/kung332/cad-java/blob/main/olamundo
 
-## *4 Condição If and/or Else <br/>
- 
+## *4 Operadores Matemáticos <br/>
+> 
+
+## *5 Condição If and/or Else <br/>
+> 
