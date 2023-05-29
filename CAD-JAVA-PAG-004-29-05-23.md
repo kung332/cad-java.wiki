@@ -1,0 +1,17 @@
+# NOVO TEC 
+
+![bRILHO](https://i.pinimg.com/564x/fb/c8/ad/fbc8ada7320ba55c4f8f9e037724fa02.jpg)
+
+***
+
+## CÓDIGOS DE APRENDIZADO
+
+## *1 JAVA <br/>
+`public class Ola { public static void main (String[]args){System.out.println("Olá Mundo"); } }` <br/><br/>
+
+## *2 Variáveis Java <br/>
+
+## *3 Operadores Matemáticos <br/>
+
+## *4 Condição If and/or Else <br/>
+ 
