@@ -13,10 +13,10 @@
 > https://github.com/kung332/cad-java/blob/main/variaveisjava <br/><br/>
 
 ## *3 Ola Mundo Kotlin e variaveis <br/>
-> https://github.com/kung332/cad-java/blob/main/olamundo
+> https://github.com/kung332/cad-java/blob/main/olamundo <br/><br/>
 
 ## *4 Operadores Matemáticos <br/>
-> https://github.com/kung332/cad-java/blob/main/contas.kt
+> https://github.com/kung332/cad-java/blob/main/contas.kt <br/><br/>
 
 ## *5 Condição If and/or Else <br/>
-> https://github.com/kung332/cad-java/blob/main/condi%C3%A7%C3%A3oifouelse.kt
+> https://github.com/kung332/cad-java/blob/main/condi%C3%A7%C3%A3oifouelse.kt <br/><br/>
