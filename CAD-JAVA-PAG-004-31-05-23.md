@@ -9,8 +9,8 @@
 ## CÓDIGOS DE APRENDIZADO - conttinuação
 
 ## *5 Classes em Koklin <br/>
->  <br/><br/>
+> https://github.com/kung332/cad-java/blob/main/Classes.java  <br/><br/>
 
 ## 5 Classes em Java <br/>
->  <br/><br/>
+> https://github.com/kung332/cad-java/blob/main/ClassesKotlin.kt <br/><br/>
 
