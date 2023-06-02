@@ -13,4 +13,4 @@
 
 
 ## *9 Métodos J  <br/>
->   <br/><br/>
+> https://github.com/kung332/cad-java/blob/main/MetodosJ.java  <br/><br/>
