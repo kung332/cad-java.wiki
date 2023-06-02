@@ -6,7 +6,7 @@
 
 ***
 
-## CÓDIGOS DE APRENDIZADO - conttinuação
+## CÓDIGOS DE APRENDIZADO - continuação
 
 ## *5 Classes em Koklin <br/>
 > https://github.com/kung332/cad-java/blob/main/Classes.java  <br/><br/>
