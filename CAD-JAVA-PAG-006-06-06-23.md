@@ -7,7 +7,7 @@
 ## CÓDIGOS DE APRENDIZADO - continuação
 
 
-## *8 FUNÇÕES-k  <br/>
+## *8 FUNÇÕES-K  <br/>
 >  <br/><br/>
 
 
