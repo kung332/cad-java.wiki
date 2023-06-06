@@ -12,6 +12,6 @@
 
 
 ## *12  FUNÇÕES-K2  <br/>
->   <br/><br/>
+>  https://github.com/kung332/cad-java/blob/main/Fun%C3%A7%C3%B5esk-2.kt <br/><br/>
 
 ### `Continuação no próximo capitulo`
