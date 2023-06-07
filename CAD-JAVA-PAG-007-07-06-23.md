@@ -1,0 +1,14 @@
+# NOVO TEC 07/06/2023
+
+![Farol Do Destino](https://i.pinimg.com/564x/06/c1/ab/06c1ab8b6ec50f28bcd8daf0e01d8928.jpg)
+
+***
+
+## CÓDIGOS DE APRENDIZADO - continuação
+
+
+## *13 FUNÇÕES-K3  <br/>
+>  https://github.com/kung332/cad-java/blob/main/fun%C3%A7%C3%A3ok.kt <br/><br/>
+
+
+### `Continuação no próximo capitulo`
