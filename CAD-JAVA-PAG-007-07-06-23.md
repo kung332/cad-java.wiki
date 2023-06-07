@@ -8,7 +8,7 @@
 
 
 ## *13 FUNÇÕES-K3  <br/>
->  https://github.com/kung332/cad-java/blob/main/fun%C3%A7%C3%A3ok.kt <br/><br/>
+>  https://github.com/kung332/cad-java/blob/main/Fun%C3%A7%C3%B5esk-3.kt <br/><br/>
 
 
 ### `Continuação no próximo capitulo`
