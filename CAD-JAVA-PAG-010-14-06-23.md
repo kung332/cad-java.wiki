@@ -6,7 +6,7 @@
 ***
 
 ## *16 APP CALCULADORA <br/>
->  <br/><br/>
+> https://github.com/kung332/cad-java/blob/main/InputK.kt  <br/><br/>
 
 ### `Continuação no próximo capitulo`
 
