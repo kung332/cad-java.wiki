@@ -8,7 +8,7 @@
 
 
 ## *11 FUNÇÕES-K  <br/>
->  https://github.com/kung332/cad-java/blob/main/fun%C3%A7%C3%A3ok.kt <br/><br/>
+>  https://github.com/kung332/cad-java/blob/main/Fun%C3%A7%C3%B5esk.kt <br/><br/>
 
 
 ## *12  FUNÇÕES-K2  <br/>
