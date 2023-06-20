@@ -5,7 +5,7 @@
 
 ***
 
-## *15 INPUT.KT <br/>
+## *INPUT.KT <br/>
 > https://github.com/kung332/cad-java/blob/main/InputK.kt  <br/><br/>
 
 ### `Continuação no próximo capitulo`
