@@ -3,3 +3,8 @@
 ![Fronteira do Fortico Norte](https://i.pinimg.com/564x/a0/2b/b8/a02bb86ca8f3e5c0a65d7fb4ed129ec4.jpg)
 
 ***
+
+## *18 ATIVIDADE 18 <br/>
+>   <br/><br/>
+
+### `Continuação no próximo capitulo`
