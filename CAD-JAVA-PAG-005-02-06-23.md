@@ -8,11 +8,11 @@
 ## CÓDIGOS DE APRENDIZADO - continuação
 
 
-## *9 TCC  <br/>
+## *8 TCC  <br/>
 > https://1drv.ms/w/s!An2EMBLL1SsAgShDh24FST35B43x?e=ml47Xf  <br/><br/>
 
 
-## *10 Métodos J  <br/>
+## *9 Métodos J  <br/>
 > https://github.com/kung332/cad-java/blob/main/MetodosJ.java  <br/><br/>
 
 ### `Continuação no próximo capitulo`
