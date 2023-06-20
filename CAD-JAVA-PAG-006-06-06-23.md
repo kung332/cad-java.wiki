@@ -7,11 +7,11 @@
 ## CÓDIGOS DE APRENDIZADO - continuação
 
 
-## *11 FUNÇÕES-K  <br/>
+## *10 FUNÇÕES-K  <br/>
 >  https://github.com/kung332/cad-java/blob/main/Fun%C3%A7%C3%B5esk.kt <br/><br/>
 
 
-## *12  FUNÇÕES-K2  <br/>
+## *11  FUNÇÕES-K2  <br/>
 >  https://github.com/kung332/cad-java/blob/main/Fun%C3%A7%C3%B5esk-2.kt <br/><br/>
 
 ### `Continuação no próximo capitulo`
