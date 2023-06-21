@@ -7,7 +7,7 @@
 ## CÓDIGOS DE APRENDIZADO - continuação
 
 
-## *12 Classesk2  <br/>
+## *12 Classes e Métodos Kotlin k2  <br/>
 > https://github.com/kung332/cad-java/blob/main/ClassesK2.kt  <br/><br/>
 
 
