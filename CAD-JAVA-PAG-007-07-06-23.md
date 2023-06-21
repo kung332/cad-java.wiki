@@ -7,7 +7,7 @@
 ## CÓDIGOS DE APRENDIZADO - continuação
 
 
-## *10.1 FUNÇÕES-K3  <br/>
+## *11.1 FUNÇÕES-K3 (parâmetro e retorno)  <br/>
 >  https://github.com/kung332/cad-java/blob/main/Fun%C3%A7%C3%B5esk-3.kt <br/><br/>
 
 
