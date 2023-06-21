@@ -11,7 +11,7 @@
 >  https://github.com/kung332/cad-java/blob/main/Fun%C3%A7%C3%B5esk.kt <br/><br/>
 
 
-## *10  FUNÇÕES-K2  <br/>
+## *10  FUNÇÕES-K2 (parâmetro e retorno)  <br/>
 >  https://github.com/kung332/cad-java/blob/main/Fun%C3%A7%C3%B5esk-2.kt <br/><br/>
 
 ### `Continuação no próximo capitulo`
