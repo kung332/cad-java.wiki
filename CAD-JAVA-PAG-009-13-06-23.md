@@ -6,7 +6,7 @@
 ***
 
 
-## *13 APP CALCULADORA <br/>
-> https://github.com/kung332/appmobili <br/><br/>
+## *13 CALCULADORA Kotlin <br/>
+> https://github.com/kung332/cad-java/blob/main/CalculadoraKotlin.kt <br/><br/>
 
 ### `Continuação no próximo capitulo`
