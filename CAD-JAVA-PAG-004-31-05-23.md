@@ -8,7 +8,7 @@
 
 ## CÓDIGOS DE APRENDIZADO - continuação
 
-## *6 Classes em Koklin <br/>
+## *6 Classes em Kotlin <br/>
 > https://github.com/kung332/cad-java/blob/main/Classes.java  <br/><br/>
 
 ## *7 Classes em Java <br/>
