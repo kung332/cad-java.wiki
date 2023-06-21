@@ -7,7 +7,7 @@
 ## CÓDIGOS DE APRENDIZADO - continuação
 
 
-## *9 FUNÇÕES-K  <br/>
+## *9 Variáveis booleanas e FUNÇÕES-K  <br/>
 >  https://github.com/kung332/cad-java/blob/main/Fun%C3%A7%C3%B5esk.kt <br/><br/>
 
 
